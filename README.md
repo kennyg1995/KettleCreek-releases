@@ -7,8 +7,11 @@ There is no source code here.
 
 ## How to get the game (and updates)
 
-1. Install **Obtainium** on your Android phone (from its official site or F-Droid).
-2. In Obtainium, tap **Add App** and paste this page's address.
-3. Obtainium installs the latest version and tells you when a new one is out.
+1. Open the latest release on this page and download the **.apk** file on your Android phone.
+2. Open it. Android asks you to allow installing from your browser or files app the first time.
+3. From the next version on, the game checks for updates by itself each time you open it, and
+   shows a card when a new one is out. Tap **Update** and your save stays as it is.
+
+Version 0.3.0 can't check by itself yet, so come back to this page once for the next version.
 
 Each release lists what changed in plain words. Thanks for playing!
